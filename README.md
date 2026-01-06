@@ -70,21 +70,26 @@ Option 10: Check if snippet is safe to delete
 Option 11: Delete snippet (only if no dependencies)
 
 ## Project Structure
+```text
 code-repository-manager/
-├── DataStructures/
-│   ├── avl_treee.py       # AVL Tree implementation
-│   ├── bst.py             # Binary Search Tree for popularity
-│   ├── graph.py           # Dependency graph
-│   ├── linked_list.py     # Version history
-│   ├── queue.py           # Recent snippets queue
-│   ├── stack.py           # Undo/Redo stacks
-│   └── trie.py            # Autocomplete trie
+│
+├── DataStructures/          # Core data structure implementations
+│   ├── avl_treee.py         # AVL Tree for fast snippet search
+│   ├── bst.py               # Binary Search Tree for popularity tracking
+│   ├── graph.py             # Dependency graph management
+│   ├── linked_list.py       # Version history handling
+│   ├── queue.py             # Recently accessed snippets queue
+│   ├── stack.py             # Undo / Redo operations
+│   └── trie.py              # Autocomplete using Trie
+│
 ├── models/
-│   └── snippet.py         # Snippet model
-├── main.py                # CLI interface
-├── manager.py             # Core business logic
-├── storage.py             # Persistence layer
-└── README.md
+│   └── snippet.py           # Snippet data model
+│
+├── main.py                  # Command-line interface (entry point)
+├── manager.py               # Core business logic
+├── storage.py               # JSON persistence layer
+└── README.md                # Project documentation
+```
 
 ## Key Concepts Demonstrated
 - Self-Balancing Trees: AVL tree maintains O(log n) operations
